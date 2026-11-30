@@ -1,0 +1,11 @@
+{
+  "intro": "Select a project to see details.",
+  "projects": [
+    { "id": "office-network", "title": "Office network setup", "category": "ict", "description": "Planning and setup of a wired and wireless network for a small office.", "image": "", "featured": true },
+    { "id": "cctv-installation", "title": "CCTV installation", "category": "ict", "description": "Camera layout, installation and handover.", "image": "", "featured": true },
+    { "id": "brand-identity", "title": "Brand identity design", "category": "multimedia", "description": "Logo and brand materials for a new organization.", "image": "", "featured": true },
+    { "id": "event-video", "title": "Event video", "category": "multimedia", "description": "Filming and editing of an organization event.", "image": "", "featured": false },
+    { "id": "business-cards", "title": "Business cards and stationery", "category": "printing", "description": "Printed identity set for a small business.", "image": "", "featured": false },
+    { "id": "event-banners", "title": "Event banners", "category": "printing", "description": "Large-format banners for a public event.", "image": "", "featured": false }
+  ]
+}

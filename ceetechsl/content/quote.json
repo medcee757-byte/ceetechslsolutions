@@ -1,0 +1,5 @@
+{
+  "intro": "Three short steps. We reply by phone, email or WhatsApp.",
+  "timelines": ["As soon as possible", "Within a month", "Within three months", "Just planning"],
+  "methods": ["Phone call", "Email", "WhatsApp"]
+}
